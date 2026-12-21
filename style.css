@@ -1,0 +1,15 @@
+*{margin:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+body{background:#0e0e10;color:#e8e8ea}
+header{display:flex;align-items:center;gap:24px;padding:16px 28px;background:#141417;border-bottom:1px solid #232329;position:sticky;top:0}
+.logo{font-weight:900;font-size:22px;letter-spacing:1px}.logo span{color:#ff5c00}
+nav{display:flex;gap:18px}nav a{color:#9a9aa3;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:#fff}#me{margin-left:auto;font-size:13px;color:#9a9aa3}
+main{max-width:1100px;margin:0 auto;padding:32px 20px}
+#gate{text-align:center;padding:80px 0}#gate h1{font-size:42px;letter-spacing:4px;margin-bottom:10px}
+#gate p{color:#7c7c85;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#16161a;border:1px solid #24242b;border-radius:12px;padding:18px}
+.card h3{font-size:16px;margin-bottom:6px}.badge{background:#ff5c00;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px}
+table{width:100%;border-collapse:collapse}th,td{padding:10px;text-align:left;border-bottom:1px solid #22222a;font-size:14px}
+button{background:#ff5c00;color:#fff;border:0;padding:8px 14px;border-radius:6px;font-weight:700;cursor:pointer}
+button.gray{background:#2a2a32}
