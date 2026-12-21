@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>re FACEIT</title><link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-widget.js?22" data-telegram-login="BOT_USERNAME"
+ data-size="large" data-userhash="1" data-onauth="onTelegramAuth(user)" data-request-access="write"></script>
+</head><body>
+<header><div class="logo">re<span>FACEIT</span></div>
+<nav><a href="#" data-tab="lobby">Лобби</a><a href="#" data-tab="matches">Матчи</a>
+<a href="#" data-tab="top">Рейтинг</a><a href="#" data-tab="panel" id="panelLink" hidden>Панель</a></nav>
+<div id="me"></div></header>
+<main>
+ <section id="gate"><h1>ВОЙТИ</h1><p>Нужен аккаунт Telegram или Google</p><div id="tg"></div></section>
+ <section id="lobby" hidden><div class="grid" id="cards"></div></section>
+ <section id="matches" hidden><div id="mlist"></div></section>
+ <section id="top" hidden><table id="top"><tr><th>#</th><th>Игрок</th><th>Ур.</th><th>ELO</th><th>В/П</th></tr></table></section>
+ <section id="panel" hidden><h2>Модерация матчей</h2><div id="mod"></div><h2>Игроки</h2><div id="users"></div></section>
+</main>
+<script src="app.js"></script></body></html>
